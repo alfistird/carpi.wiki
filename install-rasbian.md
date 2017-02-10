@@ -1,0 +1,1 @@
+install rasbian with rasbian lite image
