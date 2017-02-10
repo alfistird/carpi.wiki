@@ -1,0 +1,1 @@
+how to compile kodi 15.2 
